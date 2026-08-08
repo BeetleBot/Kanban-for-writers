@@ -1,0 +1,6 @@
+{
+  "name": "2-Tiered Kanban Board",
+  "description": "An advanced 2-tiered kanban system with movable sections, subsections, scene cards, double-click inline editing, drag-and-drop drop zone indicators, and local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
